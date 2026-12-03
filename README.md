@@ -3,35 +3,39 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:F1F0EB,100:D6DFD8&height=220&text=Sungnam.&fontSize=80&fontColor=354B44&fontAlignY=43&desc=Software%20Engineering%20%26%20Development&descSize=15&descAlignY=70" width="100%" alt="Sungnam Portfolio"/>
-
-<br/>
-
 <sub>PERSONAL PORTFOLIO — 2026</sub>
 
-### 日々、成長。
-
-*A little better every day.*
-
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1500&color=547568&center=true&vCenter=true&width=500&lines=Design.+Develop.+Improve.;Software+Engineering+Student;Building+Ideas+Into+Reality." alt="Developer introduction"/>
+<h1>S U N G N A M .</h1>
 
-<br/>
+<sub>SOFTWARE ENGINEERING & CREATIVE DEVELOPMENT</sub>
+
+<br/><br/>
+
+<h3>日々、成長。</h3>
+
+<i>A little better every day.</i>
+
+<br/><br/>
 
 <a href="https://github.com/VIichan16">
-<img src="https://img.shields.io/badge/GitHub-354B44?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-354B44?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 &nbsp;
 <a href="https://www.instagram.com/sungnam_pic/">
-<img src="https://img.shields.io/badge/Instagram-788C80?style=flat-square&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-788C80?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 &nbsp;
-<img src="https://komarev.com/ghpvc/?username=VIichan16&label=Visitors&color=547568&style=flat-square"/>
+<a href="https://github.com/VIichan16?tab=repositories">
+<img src="https://img.shields.io/badge/Projects-596B62?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
+</a>
 
 <br/><br/>
 
 <sub>BASED IN SOUTH KOREA · COMPUTER SOFTWARE ENGINEERING</sub>
+
+<br/><br/>
 
 </div>
 
@@ -61,11 +65,13 @@ I believe that meaningful development begins with curiosity and grows through co
 
 <b>Currently exploring</b>
 
-- Full-stack Development
-- Software Architecture
-- Database Engineering
-- UI / UX Development
-- Game Development
+<ul>
+<li>Full-stack Development</li>
+<li>Software Architecture</li>
+<li>Database Engineering</li>
+<li>UI / UX Development</li>
+<li>Game Development</li>
+</ul>
 
 </td>
 <td width="35%" valign="top">
@@ -74,7 +80,7 @@ I believe that meaningful development begins with curiosity and grows through co
 
 <sub>NAME</sub>
 
-Sungnam
+<b>Sungnam</b>
 
 <sub>LOCATION</sub>
 
@@ -102,9 +108,9 @@ Always Learning
 
 <br/>
 
-<!-- ━━━━━━━━━━━━━━━ TECHNOLOGY ━━━━━━━━━━━━━━━ -->
-
 ---
+
+<!-- ━━━━━━━━━━━━━━━ TECHNOLOGY ━━━━━━━━━━━━━━━ -->
 
 <sub>02 — TECHNOLOGY / 技術</sub>
 
@@ -115,6 +121,7 @@ A collection of technologies I use to turn ideas into reality.
 <br/>
 
 <table>
+
 <tr>
 <td width="180" valign="middle">
 
@@ -125,7 +132,23 @@ A collection of technologies I use to turn ideas into reality.
 </td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=java,c,cpp,cs,python,swift,js&theme=light" alt="Java, C, C++, C#, Python, Swift, JavaScript"/>
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" alt="Swift"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript"/>
+
+<br/>
+
+<sub>Java · C · C++ · C# · Python · Swift · JavaScript</sub>
 
 </td>
 </tr>
@@ -140,7 +163,17 @@ A collection of technologies I use to turn ideas into reality.
 </td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=light" alt="HTML, CSS, React, Vite"/>
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite"/>
+
+<br/>
+
+<sub>HTML · CSS · React · Vite</sub>
 
 </td>
 </tr>
@@ -155,7 +188,13 @@ A collection of technologies I use to turn ideas into reality.
 </td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=light" alt="Node.js, Express"/>
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express"/>
+
+<br/>
+
+<sub>Node.js · Express</sub>
 
 </td>
 </tr>
@@ -170,7 +209,13 @@ A collection of technologies I use to turn ideas into reality.
 </td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" alt="MySQL, PostgreSQL"/>
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"/>
+
+<br/>
+
+<sub>MySQL · PostgreSQL</sub>
 
 </td>
 </tr>
@@ -185,7 +230,15 @@ A collection of technologies I use to turn ideas into reality.
 </td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=docker,nginx,linux&theme=light" alt="Docker, Nginx, Linux"/>
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" alt="Nginx"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux"/>
+
+<br/>
+
+<sub>Docker · Nginx · Linux</sub>
 
 </td>
 </tr>
@@ -193,14 +246,26 @@ A collection of technologies I use to turn ideas into reality.
 <tr>
 <td>
 
-<b>06. Tools</b>
+<b>06. Development</b>
 
 <sub>開発環境</sub>
 
 </td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,unity&theme=light" alt="Git, GitHub, IntelliJ IDEA, VS Code, Unity"/>
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="IntelliJ IDEA"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" alt="Gradle"/>
+
+<br/>
+
+<sub>Git · GitHub · IntelliJ IDEA · VS Code · Gradle</sub>
 
 </td>
 </tr>
@@ -208,24 +273,52 @@ A collection of technologies I use to turn ideas into reality.
 <tr>
 <td>
 
-<b>07. Creative</b>
+<b>07. Game Development</b>
+
+<sub>ゲーム開発</sub>
+
+</td>
+<td>
+
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" alt="Unity"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#"/>
+
+<br/>
+
+<sub>Unity · C#</sub>
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+<b>08. Creative Tools</b>
 
 <sub>クリエイティブ</sub>
 
 </td>
 <td>
 
-<img src="https://skillicons.dev/icons?i=ps,ae&theme=light" alt="Photoshop, After Effects"/>
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" alt="Photoshop"/>
+&nbsp;
+<img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aftereffects/aftereffects-original.svg" alt="After Effects"/>
+
+<br/>
+
+<sub>Photoshop · After Effects</sub>
 
 </td>
 </tr>
+
 </table>
 
 <br/>
 
-<!-- ━━━━━━━━━━━━━━━ PROJECTS ━━━━━━━━━━━━━━━ -->
-
 ---
+
+<!-- ━━━━━━━━━━━━━━━ PROJECTS ━━━━━━━━━━━━━━━ -->
 
 <sub>03 — SELECTED WORKS / 作品集</sub>
 
@@ -233,9 +326,10 @@ A collection of technologies I use to turn ideas into reality.
 
 <sub>FROM SMALL IDEAS TO MEANINGFUL EXPERIENCES.</sub>
 
-<br/>
+<br/><br/>
 
 <table>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -243,7 +337,7 @@ A collection of technologies I use to turn ideas into reality.
 
 <h2>CodeStack.</h2>
 
-<img src="https://img.shields.io/badge/WEB_APPLICATION-354B44?style=flat-square"/>
+<img src="https://img.shields.io/badge/WEB_APPLICATION-354B44?style=flat-square" alt="Web Application"/>
 
 <h4>Online Learning Platform</h4>
 
@@ -251,31 +345,43 @@ A modern learning platform designed to provide an intuitive and efficient online
 
 <br/>
 
-<b>Features</b>
+<b>Key Features</b>
 
-- Video lecture management
-- Learning progress tracking
-- Learning analytics
-- Administrator dashboard
-- Responsive web interface
+<ul>
+<li>Video lecture management</li>
+<li>Learning progress tracking</li>
+<li>Learning analytics</li>
+<li>Administrator dashboard</li>
+<li>Responsive web interface</li>
+</ul>
 
 <br/>
 
-<code>React</code>
-<code>Node.js</code>
-<code>Express</code>
-<code>Docker</code>
+<b>Technology</b>
 
 <br/><br/>
 
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React"/>
+&nbsp;
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js"/>
+&nbsp;
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express"/>
+&nbsp;
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker"/>
+
+<br/><br/>
+
+<sub>WEB DEVELOPMENT · EDUCATION</sub>
+
 </td>
+
 <td width="50%" valign="top">
 
 <sub>PROJECT NO. 002</sub>
 
 <h2>Crowdfunding.</h2>
 
-<img src="https://img.shields.io/badge/SOFTWARE_SYSTEM-788C80?style=flat-square"/>
+<img src="https://img.shields.io/badge/SOFTWARE_SYSTEM-788C80?style=flat-square" alt="Software System"/>
 
 <h4>Crowdfunding Platform</h4>
 
@@ -283,21 +389,31 @@ A funding management system connecting creative project makers with supporters.
 
 <br/>
 
-<b>Features</b>
+<b>Key Features</b>
 
-- Project management
-- Reward management
-- Socket communication
-- User authentication
-- Database integration
+<ul>
+<li>Project management</li>
+<li>Reward management</li>
+<li>Socket communication</li>
+<li>User authentication</li>
+<li>Database integration</li>
+</ul>
 
 <br/>
 
-<code>Java</code>
-<code>MySQL</code>
-<code>Gradle</code>
+<b>Technology</b>
 
 <br/><br/>
+
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java"/>
+&nbsp;
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"/>
+&nbsp;
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" alt="Gradle"/>
+
+<br/><br/>
+
+<sub>SOFTWARE ENGINEERING · DATABASE</sub>
 
 </td>
 </tr>
@@ -309,7 +425,7 @@ A funding management system connecting creative project makers with supporters.
 
 <h2>BlueMoonGames.</h2>
 
-<img src="https://img.shields.io/badge/GAME_DEVELOPMENT-596B62?style=flat-square"/>
+<img src="https://img.shields.io/badge/GAME_DEVELOPMENT-596B62?style=flat-square" alt="Game Development"/>
 
 <h4>Independent Game Development</h4>
 
@@ -319,40 +435,52 @@ A creative development initiative exploring interactive storytelling and digital
 
 <b>Development Areas</b>
 
-- Game system development
-- Scene management
-- User interface design
-- Interactive storytelling
+<ul>
+<li>Game system development</li>
+<li>Scene management</li>
+<li>User interface design</li>
+<li>Interactive storytelling</li>
+</ul>
 
 <br/>
 
-<code>Unity</code>
-<code>C#</code>
+<b>Technology</b>
 
 <br/><br/>
 
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" alt="Unity"/>
+&nbsp;
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#"/>
+
+<br/><br/>
+
+<sub>GAME DEVELOPMENT · CREATIVITY</sub>
+
 </td>
+
 <td width="50%" valign="top">
 
 <sub>PROJECT NO. 004</sub>
 
 <h2>Next Chapter.</h2>
 
-<img src="https://img.shields.io/badge/COMING_SOON-A3ADA5?style=flat-square"/>
+<img src="https://img.shields.io/badge/COMING_SOON-A3ADA5?style=flat-square" alt="Coming Soon"/>
 
 <h4>Research & Development</h4>
 
 Exploring new possibilities and preparing for the next creative challenge.
 
-<br/>
-
-<br/>
+<br/><br/>
 
 <div align="center">
 
-<h3>まだ、途中。</h3>
+<h2>まだ、途中。</h2>
 
 <i>Still in the making.</i>
+
+<br/><br/>
+
+<sub>IDEAS → RESEARCH → DEVELOPMENT</sub>
 
 <br/><br/>
 
@@ -364,19 +492,24 @@ Exploring new possibilities and preparing for the next creative challenge.
 
 </td>
 </tr>
+
 </table>
+
+<br/>
 
 <div align="right">
 
-[View all projects ↗](https://github.com/VIichan16?tab=repositories)
+<a href="https://github.com/VIichan16?tab=repositories">
+View all projects ↗
+</a>
 
 </div>
 
 <br/>
 
-<!-- ━━━━━━━━━━━━━━━ ACTIVITY ━━━━━━━━━━━━━━━ -->
-
 ---
+
+<!-- ━━━━━━━━━━━━━━━ DEVELOPMENT ━━━━━━━━━━━━━━━ -->
 
 <sub>04 — DEVELOPMENT RECORD / 開発記録</sub>
 
@@ -388,11 +521,23 @@ Every commit represents a small step forward.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VIichan16&bg_color=F1F0EB&color=354B44&line=547568&point=354B44&area=true&area_color=D6DFD8&hide_border=true&custom_title=Development%20Timeline" width="100%" alt="GitHub Activity Graph"/>
+<h2>一歩ずつ、前へ。</h2>
+
+<i>One step forward at a time.</i>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=VIichan16&hide_border=true&background=F1F0EB&ring=547568&fire=547568&currStreakLabel=354B44&sideLabels=354B44&currStreakNum=354B44&sideNums=354B44&dates=788C80&stroke=D6DFD8" width="75%" alt="GitHub Streak"/>
+<a href="https://github.com/VIichan16?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-354B44?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+</a>
+&nbsp;
+<a href="https://github.com/VIichan16">
+<img src="https://img.shields.io/badge/Development_Activity-788C80?style=for-the-badge&logo=github&logoColor=white" alt="Development Activity"/>
+</a>
+&nbsp;
+<a href="https://github.com/VIichan16?tab=stars">
+<img src="https://img.shields.io/badge/Stars-596B62?style=for-the-badge&logo=github&logoColor=white" alt="Stars"/>
+</a>
 
 <br/><br/>
 
@@ -402,11 +547,36 @@ Every commit represents a small step forward.
 
 <br/>
 
-<!-- ━━━━━━━━━━━━━━━ PHILOSOPHY ━━━━━━━━━━━━━━━ -->
+---
+
+<!-- ━━━━━━━━━━━━━━━ CURRENT FOCUS ━━━━━━━━━━━━━━━ -->
+
+<sub>05 — CURRENT FOCUS / 現在の目標</sub>
+
+## What I'm working on.
+
+| Field | Focus |
+| :--- | :--- |
+| Software Engineering | Clean Code & Software Architecture |
+| Frontend | React & User Experience |
+| Backend | REST API & Server Development |
+| Database | Database Design & Optimization |
+| Infrastructure | Docker & Deployment |
+| Creative Development | UI Design & Game Development |
+
+<br/>
+
+> 継続は力なり。
+>
+> Consistency is strength.
+
+<br/>
 
 ---
 
-<sub>05 — PHILOSOPHY / 信念</sub>
+<!-- ━━━━━━━━━━━━━━━ PHILOSOPHY ━━━━━━━━━━━━━━━ -->
+
+<sub>06 — PHILOSOPHY / 信念</sub>
 
 ## The way I work.
 
@@ -414,45 +584,61 @@ Every commit represents a small step forward.
 
 <table>
 <tr>
+
 <td width="33%" align="center">
+
+<br/>
 
 <sub>01</sub>
 
-<h2>学</h2>
+<h1>学</h1>
 
 <b>Learn.</b>
+
+<br/><br/>
 
 <sub>Stay curious.</sub>
 
 <br/><br/>
 
 </td>
+
 <td width="33%" align="center">
+
+<br/>
 
 <sub>02</sub>
 
-<h2>創</h2>
+<h1>創</h1>
 
 <b>Create.</b>
+
+<br/><br/>
 
 <sub>Make ideas real.</sub>
 
 <br/><br/>
 
 </td>
+
 <td width="33%" align="center">
+
+<br/>
 
 <sub>03</sub>
 
-<h2>進</h2>
+<h1>進</h1>
 
 <b>Improve.</b>
+
+<br/><br/>
 
 <sub>Keep moving forward.</sub>
 
 <br/><br/>
 
 </td>
+
 </tr>
 </table>
 
@@ -460,68 +646,108 @@ Every commit represents a small step forward.
 
 <div align="center">
 
-### 完璧より、進歩。
+<h2>完璧より、進歩。</h2>
 
-*Progress over perfection.*
+<i>Progress over perfection.</i>
 
-<br/>
+<br/><br/>
 
-Good software is built through curiosity,  
+Good software is built through curiosity,<br/>
 thoughtful decisions, and continuous improvement.
 
+<br/><br/>
+
+<sub>DISCIPLINE OVER MOTIVATION.</sub>
+
 <br/>
+
+<sub>CREATION OVER CONSUMPTION.</sub>
+
+<br/>
+
+<sub>PROGRESS OVER PERFECTION.</sub>
 
 </div>
 
-<!-- ━━━━━━━━━━━━━━━ CONTACT ━━━━━━━━━━━━━━━ -->
+<br/>
 
 ---
 
-<sub>06 — CONTACT / 連絡先</sub>
+<!-- ━━━━━━━━━━━━━━━ CONTACT ━━━━━━━━━━━━━━━ -->
+
+<sub>07 — CONTACT / 連絡先</sub>
 
 ## Let's connect.
 
 <table>
+
 <tr>
-<td width="150"><b>GitHub</b></td>
-<td><a href="https://github.com/VIichan16">github.com/VIichan16</a></td>
+<td width="150">
+
+<img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"/>
+&nbsp;
+<b>GitHub</b>
+
+</td>
+<td>
+
+<a href="https://github.com/VIichan16">
+github.com/VIichan16
+</a>
+
+</td>
 </tr>
+
 <tr>
 <td><b>Instagram</b></td>
-<td><a href="https://www.instagram.com/sungnam_pic/">@sungnam_pic</a></td>
+<td>
+
+<a href="https://www.instagram.com/sungnam_pic/">
+@sungnam_pic
+</a>
+
+</td>
 </tr>
+
 <tr>
 <td><b>Location</b></td>
 <td>South Korea</td>
 </tr>
+
 </table>
 
 <br/>
 
-<!-- ━━━━━━━━━━━━━━━ FOOTER ━━━━━━━━━━━━━━━ -->
-
 ---
+
+<!-- ━━━━━━━━━━━━━━━ FOOTER ━━━━━━━━━━━━━━━ -->
 
 <div align="center">
 
 <br/>
 
-<sub>THANK YOU FOR VISITING.</sub>
+<sub>END OF PORTFOLIO — 2026</sub>
+
+<br/><br/>
 
 <h2>また、いつか。</h2>
 
-*Until next time.*
+<i>Until next time.</i>
 
-<br/>
+<br/><br/>
 
 <sub>DESIGN · ENGINEERING · CREATIVITY</sub>
 
 <br/><br/>
 
-<sub>© 2026 SUNGNAM — PERSONAL PORTFOLIO</sub>
+<a href="https://github.com/VIichan16">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://www.instagram.com/sungnam_pic/">Instagram</a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:D6DFD8,100:354B44&height=8&section=footer" width="100%" alt="Footer"/>
+<sub>© 2026 SUNGNAM — PERSONAL PORTFOLIO</sub>
+
+<br/>
 
 </div>
