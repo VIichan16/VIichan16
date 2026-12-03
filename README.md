@@ -1,266 +1,169 @@
 
-<!-- HEADER -->
+<!-- ========================================= -->
+<!--                HEADER                     -->
+<!-- ========================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:161616,100:450A0A&height=230&section=header&text=S%20U%20N%20G%20N%20A%20M&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20DEVELOPER%20%2F%20CREATIVE%20THINKER&descSize=12&descAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,50:18181B,100:450A0A&height=200&section=header&text=SUNGNAM&fontSize=65&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%26%20DEVELOPMENT&descSize=13&descAlignY=68" alt="Sungnam - Software Engineering"/>
 
 <br/>
 
-<sub>PERSONAL ARCHIVE &nbsp; / &nbsp; DIGITAL PORTFOLIO &nbsp; / &nbsp; EST. 2026</sub>
+<sub>PERSONAL PORTFOLIO &nbsp; / &nbsp; DEVELOPER ARCHIVE</sub>
 
-<br/><br/>
+# 技術で、未来を創る。
 
-# 創造すること、生きること。
-
-**To create is to live.**
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1200&color=DC2626&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Turning+Ideas+Into+Digital+Experiences;Always+Learning.+Always+Creating.;%E6%98%A8%E6%97%A5%E3%81%AE%E8%87%AA%E5%88%86%E3%82%92%E8%B6%85%E3%81%88%E3%81%A6%E3%81%84%E3%81%91%E3%80%82"/>
+**Building the future through technology.**
 
 <br/>
 
-<a href="https://github.com/VIichan16">
-  <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.instagram.com/sungnam_pic/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+`SOFTWARE ENGINEERING` &nbsp; `FULL-STACK` &nbsp; `CREATIVE DEVELOPMENT`
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=VIichan16&label=VISITORS&color=991b1b&style=flat-square"/>
+[GitHub](https://github.com/VIichan16)
+&nbsp; ─ &nbsp;
+[Instagram](https://www.instagram.com/sungnam_pic/)
+&nbsp; ─ &nbsp;
+[Repositories](https://github.com/VIichan16?tab=repositories)
+
+<br/>
 
 </div>
 
-<br/>
-
 ---
 
-<!-- ABOUT -->
+<!-- ========================================= -->
+<!--                 PROFILE                   -->
+<!-- ========================================= -->
 
-<sub>01 / IDENTITY</sub>
+<sub>01 — INTRODUCTION</sub>
 
-## 自己紹介 — About Me
+## 自己紹介 / About Me
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="60%" valign="top">
 
-### Hello, I'm Sungnam.
+<h3>Design. Develop. Improve.</h3>
 
-Computer Software Engineering student  
+I am a Computer Software Engineering student
 based in South Korea.
 
-I enjoy building digital experiences that combine
-**technology, functionality, and visual design.**
+I focus on building software that combines
+functionality, scalability, and thoughtful design.
 
-Beyond programming, I am interested in Japanese
-animation, photography, and creative culture.
-
-I believe that great software is not only about
-how it works, but also how it feels.
+My goal is to create meaningful digital products
+while continuously improving my technical skills
+and exploring new technologies.
 
 <br/>
 
-**Currently exploring**
+<b>Current Focus</b>
 
-- Full-stack Web Development
-- Software Architecture
-- Database Engineering
-- Creative UI / UX Design
-- Game Development
+<ul>
+<li>Full-stack Web Development</li>
+<li>Software Architecture</li>
+<li>Database Engineering</li>
+<li>UI / UX Development</li>
+<li>Game Development</li>
+</ul>
 
 </td>
-<td width="38%" valign="top">
+<td width="40%" valign="top">
 
-```yaml
-PROFILE:
-  name: Sungnam
-  location: South Korea
-  role: Developer
-  status: Learning
+<h3>Developer Profile</h3>
 
-INTERESTS:
-  - Programming
-  - Japanese Anime
-  - Photography
-  - Digital Design
+<pre>
+NAME      Sungnam
+ROLE      Developer
+FIELD     Software Engineering
+LOCATION  South Korea
 
-MISSION:
-  Create something
-  worth remembering.
-```
+FOCUS
+ ├─ Architecture
+ ├─ Development
+ ├─ Design
+ └─ Problem Solving
+
+STATUS
+ └─ Always Learning
+</pre>
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-> 「好きなものは、好きだと言えばいい。」
+> **「昨日の自分を超えていけ。」**
 >
-> Never be ashamed of what you love.
+> Become better than you were yesterday.
 
 <br/>
 
 ---
 
-<!-- TECH STACK -->
+<!-- ========================================= -->
+<!--                TECH STACK                 -->
+<!-- ========================================= -->
 
-<sub>02 / TECHNOLOGY</sub>
+<sub>02 — TECHNOLOGY</sub>
 
-## 技術 — Technical Arsenal
-
-<div align="center">
-
-<br/>
-
-**01 — PROGRAMMING LANGUAGES**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=java,cpp,c,python,swift,js&theme=dark"/>
-
-<br/><br/>
-
-**02 — WEB DEVELOPMENT**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,vite&theme=dark"/>
-
-<br/><br/>
-
-**03 — DATABASE & INFRASTRUCTURE**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,docker,nginx,linux&theme=dark"/>
-
-<br/><br/>
-
-**04 — DEVELOPMENT ENVIRONMENT**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,unity&theme=dark"/>
-
-<br/><br/>
-
-**05 — CREATIVE TOOLS**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=ps,ae&theme=dark"/>
-
-<br/><br/>
-
-</div>
-
----
-
-<!-- PROJECTS -->
-
-<sub>03 / SELECTED WORKS</sub>
-
-## 作品 — Project Archive
+## 技術 / Technical Stack
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<sub>PROJECT / 001</sub>
-
-### CodeStack
-
-**Online Learning Platform**
-
-A modern online learning platform featuring
-video lectures, course management, learning
-progress tracking, and an interactive interface.
-
-<br/>
-
-<img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs"/>
-<img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker"/>
-
-<br/><br/>
-
-<a href="https://github.com/VIichan16?tab=repositories">
-  EXPLORE PROJECT ↗
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<sub>PROJECT / 002</sub>
-
-### Crowdfunding Platform
-
-**Funding Management System**
-
-A platform connecting creative project makers
-with supporters through a structured funding
-and reward management system.
-
-<br/>
-
-<img src="https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk"/>
-<img src="https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql"/>
-<img src="https://img.shields.io/badge/Gradle-111111?style=flat-square&logo=gradle"/>
-
-<br/><br/>
-
-<a href="https://github.com/VIichan16?tab=repositories">
-  EXPLORE PROJECT ↗
-</a>
-
+<td width="200"><b>Languages</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=java,cpp,c,python,swift,js&theme=dark" alt="Java, C++, C, Python, Swift, JavaScript"/>
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
-
-<sub>PROJECT / 003</sub>
-
-### BlueMoonGames
-
-**Independent Game Development**
-
-An independent creative initiative exploring
-visual novels, interactive storytelling,
-and character-driven experiences.
-
-<br/>
-
-<img src="https://img.shields.io/badge/Unity-111111?style=flat-square&logo=unity"/>
-<img src="https://img.shields.io/badge/C%23-111111?style=flat-square&logo=csharp"/>
-
-<br/><br/>
-
-<sub>CREATIVE DEVELOPMENT</sub>
-
+<td><b>Frontend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="HTML, CSS, React, Vite"/>
 </td>
-<td width="50%" valign="top">
+</tr>
 
-<sub>PROJECT / 004</sub>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express"/>
+</td>
+</tr>
 
-### What's Next?
+<tr>
+<td><b>Database</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL, PostgreSQL"/>
+</td>
+</tr>
 
-**Something New Is Coming.**
+<tr>
+<td><b>Infrastructure</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=docker,nginx,linux&theme=dark" alt="Docker, Nginx, Linux"/>
+</td>
+</tr>
 
-Exploring new technologies, experimenting
-with ideas, and building the next project.
+<tr>
+<td><b>Development Tools</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode&theme=dark" alt="Git, GitHub, IntelliJ IDEA, VS Code"/>
+</td>
+</tr>
 
-<br/>
+<tr>
+<td><b>Game Development</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=unity,cs&theme=dark" alt="Unity, C#"/>
+</td>
+</tr>
 
-`STATUS: IN DEVELOPMENT`
-
-<br/><br/>
-
-<sub>TO BE CONTINUED...</sub>
-
+<tr>
+<td><b>Creative Tools</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=ps,ae&theme=dark" alt="Photoshop, After Effects"/>
 </td>
 </tr>
 </table>
@@ -269,27 +172,141 @@ with ideas, and building the next project.
 
 ---
 
-<!-- GITHUB ANALYTICS -->
+<!-- ========================================= -->
+<!--                 PROJECTS                  -->
+<!-- ========================================= -->
 
-<sub>04 / DEVELOPMENT DATA</sub>
+<sub>03 — SELECTED WORKS</sub>
 
-## 記録 — GitHub Analytics
+## 作品 / Project Archive
 
-<div align="center">
+<table>
 
-<br/>
+<tr>
+<td width="50%" valign="top">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VIichan16&show_icons=true&hide_border=true&bg_color=0D1117&title_color=DC2626&icon_color=DC2626&text_color=C9D1D9&rank_icon=github"/>
+<sub>001 / WEB APPLICATION</sub>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIichan16&layout=compact&hide_border=true&bg_color=0D1117&title_color=DC2626&text_color=C9D1D9"/>
+<h2>CodeStack</h2>
 
-<br/><br/>
+<b>Online Learning Platform</b>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=VIichan16&hide_border=true&background=0D1117&ring=DC2626&fire=EF4444&currStreakLabel=DC2626&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=6B7280"/>
+<p>
+A modern online learning platform designed
+for an efficient and intuitive learning experience.
+</p>
 
-<br/><br/>
+<b>Key Features</b>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VIichan16&bg_color=0D1117&color=9CA3AF&line=DC2626&point=FFFFFF&area=true&area_color=991B1B&hide_border=true&custom_title=DEVELOPMENT%20TIMELINE"/>
+<ul>
+<li>Video lecture management</li>
+<li>Learning progress tracking</li>
+<li>Learning analytics</li>
+<li>Administrator dashboard</li>
+<li>Responsive user interface</li>
+</ul>
+
+<code>React</code>
+<code>Node.js</code>
+<code>Express</code>
+<code>Docker</code>
+
+</td>
+
+<td width="50%" valign="top">
+
+<sub>002 / SOFTWARE SYSTEM</sub>
+
+<h2>Crowdfunding Platform</h2>
+
+<b>Funding Management System</b>
+
+<p>
+A crowdfunding system connecting project
+creators with supporters through a structured
+funding environment.
+</p>
+
+<b>Key Features</b>
+
+<ul>
+<li>Project management</li>
+<li>Reward management</li>
+<li>Socket communication</li>
+<li>User authentication</li>
+<li>Database integration</li>
+</ul>
+
+<code>Java</code>
+<code>MySQL</code>
+<code>MyBatis</code>
+<code>Gradle</code>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<sub>003 / GAME DEVELOPMENT</sub>
+
+<h2>BlueMoonGames</h2>
+
+<b>Independent Game Development</b>
+
+<p>
+A creative development initiative focused
+on interactive storytelling and immersive
+digital experiences.
+</p>
+
+<b>Development Areas</b>
+
+<ul>
+<li>Game system development</li>
+<li>Interactive storytelling</li>
+<li>User interface design</li>
+<li>Scene management</li>
+</ul>
+
+<code>Unity</code>
+<code>C#</code>
+
+</td>
+
+<td width="50%" valign="top">
+
+<sub>004 / FUTURE PROJECT</sub>
+
+<h2>Next Project</h2>
+
+<b>Research & Development</b>
+
+<p>
+Exploring new technologies, experimenting
+with ideas, and preparing for the next challenge.
+</p>
+
+<pre>
+[ SYSTEM STATUS ]
+
+Research       ACTIVE
+Planning       ACTIVE
+Development    PENDING
+
+> Awaiting next challenge...
+</pre>
+
+<code>Coming Soon</code>
+
+</td>
+</tr>
+
+</table>
+
+<div align="right">
+
+[Explore all repositories →](https://github.com/VIichan16?tab=repositories)
 
 </div>
 
@@ -297,73 +314,144 @@ with ideas, and building the next project.
 
 ---
 
-<!-- CONTRIBUTION ANIMATION -->
+<!-- ========================================= -->
+<!--              DEVELOPMENT LOG              -->
+<!-- ========================================= -->
 
-<sub>05 / CONTRIBUTION HISTORY</sub>
+<sub>04 — DEVELOPMENT JOURNAL</sub>
 
-## 軌跡 — Digital Footprints
+## 開発 / Development Log
 
-<div align="center">
+```text
+SUNGNAM DEVELOPMENT ENVIRONMENT
+─────────────────────────────────────────────
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VIichan16/VIichan16/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VIichan16/VIichan16/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution animation" src="https://raw.githubusercontent.com/VIichan16/VIichan16/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
+[ CORE ]  Software Engineering
+[ WEB  ]  Full-stack Development
+[ DATA ]  Database Architecture
+[ GAME ]  Interactive Development
+[ UI   ]  User Experience Design
 
-<br/>
+─────────────────────────────────────────────
 
-<sub>EVERY COMMIT IS A SMALL STEP FORWARD.</sub>
+> Learn continuously.
+> Build meaningful products.
+> Write maintainable code.
+> Improve with every iteration.
 
-</div>
+SYSTEM STATUS: ONLINE
+```
 
 <br/>
 
 ---
 
-<!-- PHILOSOPHY -->
+<!-- ========================================= -->
+<!--                 ACTIVITY                  -->
+<!-- ========================================= -->
 
-<sub>06 / PHILOSOPHY</sub>
+<sub>05 — ACTIVITY</sub>
 
-## 信念 — The Way I Think
+## 記録 / Development Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VIichan16&bg_color=0d1117&color=9ca3af&line=dc2626&point=ffffff&area=true&hide_border=true&custom_title=Development%20Activity" alt="GitHub development activity"/>
+
+<br/>
+
+<sub>EVERY COMMIT IS A STEP FORWARD.</sub>
+
+</div>
+
+<br/>
+
+<details>
+<summary><b>View GitHub Activity & Repositories</b></summary>
+
+<br/>
+
+- [GitHub Profile](https://github.com/VIichan16)
+- [Public Repositories](https://github.com/VIichan16?tab=repositories)
+- [GitHub Stars](https://github.com/VIichan16?tab=stars)
+
+</details>
+
+<br/>
+
+---
+
+<!-- ========================================= -->
+<!--                PHILOSOPHY                 -->
+<!-- ========================================= -->
+
+<sub>06 — PHILOSOPHY</sub>
+
+## 信念 / Development Philosophy
 
 <div align="center">
 
 <br/>
 
-# 昨日の自分を超えていけ。
+# 完璧より、進歩。
 
-*Become better than you were yesterday.*
+*Progress over perfection.*
 
 <br/>
 
-`01. LEARN` &nbsp; ── &nbsp;
-`02. CREATE` &nbsp; ── &nbsp;
-`03. IMPROVE`
+<table>
+<tr>
+<td align="center" width="33%">
 
-<br/><br/>
+<h3>01</h3>
 
-**Discipline over motivation.**
+<b>LEARN</b>
 
-**Progress over perfection.**
+<sub>Stay curious.</sub>
 
-**Creation over consumption.**
+</td>
 
-<br/><br/>
+<td align="center" width="33%">
+
+<h3>02</h3>
+
+<b>BUILD</b>
+
+<sub>Turn ideas into reality.</sub>
+
+</td>
+
+<td align="center" width="33%">
+
+<h3>03</h3>
+
+<b>EVOLVE</b>
+
+<sub>Never stop improving.</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+**Clean Code. Clear Thinking. Continuous Growth.**
+
+<br/>
 
 </div>
 
 ---
 
-<!-- SYSTEM FOOTER -->
+<!-- ========================================= -->
+<!--                  FOOTER                   -->
+<!-- ========================================= -->
 
 <div align="center">
 
 <br/>
 
-<sub>END OF ARCHIVE / 001</sub>
-
-<br/><br/>
+<sub>END OF ARCHIVE — 001</sub>
 
 ### まだ、物語は終わらない。
 
@@ -371,18 +459,16 @@ with ideas, and building the next project.
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=3500&pause=1500&color=DC2626&center=true&vCenter=true&width=450&lines=One+more+commit.;One+more+challenge.;One+step+closer." />
-
-<br/>
-
-<a href="https://github.com/VIichan16">
-  <img src="https://img.shields.io/badge/RETURN_TO_PROFILE-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[GitHub](https://github.com/VIichan16)
+&nbsp; / &nbsp;
+[Instagram](https://www.instagram.com/sungnam_pic/)
 
 <br/><br/>
 
-<sub>DESIGNED BY SUNGNAM &nbsp; © 2026</sub>
+<sub>DESIGNED BY SUNGNAM © 2026</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:450A0A,50:161616,100:080808&height=15&section=footer"/>
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:450A0A,50:18181B,100:09090B&height=8&section=footer" alt="Footer"/>
 
 </div>
