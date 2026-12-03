@@ -1,119 +1,237 @@
 
+<!-- ━━━━━━━━━━━━━━━ HEADER ━━━━━━━━━━━━━━━ -->
+
 <div align="center">
 
-<img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1600&h=450&q=85" width="100%" alt="Japan Landscape"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:F1F0EB,100:D6DFD8&height=220&text=Sungnam.&fontSize=80&fontColor=354B44&fontAlignY=43&desc=Software%20Engineering%20%26%20Development&descSize=15&descAlignY=70" width="100%" alt="Sungnam Portfolio"/>
 
 <br/>
 
-<sub>日々、成長。 — A LITTLE BETTER EVERY DAY</sub>
+<sub>PERSONAL PORTFOLIO — 2026</sub>
 
-# こんにちは、Sungnam です。
+### 日々、成長。
 
-**Software Engineering Student · Developer**
+*A little better every day.*
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=D98C9F&center=true&vCenter=true&width=500&lines=Learning+something+new+every+day.;Creating+meaningful+digital+experiences.;One+step+closer+to+my+dream." alt="Introduction"/>
+<br/>
 
-「小さな一歩が、大きな未来につながる。」
-
-*Small steps lead to a greater future.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1500&color=547568&center=true&vCenter=true&width=500&lines=Design.+Develop.+Improve.;Software+Engineering+Student;Building+Ideas+Into+Reality." alt="Developer introduction"/>
 
 <br/>
 
 <a href="https://github.com/VIichan16">
-<img src="https://img.shields.io/badge/GitHub-333333?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-354B44?style=flat-square&logo=github&logoColor=white"/>
 </a>
+&nbsp;
 <a href="https://www.instagram.com/sungnam_pic/">
-<img src="https://img.shields.io/badge/Instagram-D98C9F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-788C80?style=flat-square&logo=instagram&logoColor=white"/>
 </a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=VIichan16&label=Visitors&color=547568&style=flat-square"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=VIichan16&color=d98c9f&style=flat-square&label=Visitors"/>
+<sub>BASED IN SOUTH KOREA · COMPUTER SOFTWARE ENGINEERING</sub>
 
 </div>
 
 ---
 
-## 一、私について — About Me
+<!-- ━━━━━━━━━━━━━━━ PROFILE ━━━━━━━━━━━━━━━ -->
+
+<sub>01 — PROFILE / 自己紹介</sub>
+
+## About me.
 
 <table>
 <tr>
 <td width="65%" valign="top">
 
-### はじめまして。
+<h3>Creating with purpose.</h3>
 
-Hello, I'm **Sungnam**, a Computer Software Engineering student from South Korea.
+Hello, I'm <b>Sungnam</b>.
 
-I enjoy creating software that brings together technology, creativity, and thoughtful design.
+A Computer Software Engineering student based in South Korea.
 
-I am constantly learning, exploring new technologies, and turning ideas into meaningful projects.
+I am interested in building software that balances functionality, reliability, and thoughtful design.
+
+I believe that meaningful development begins with curiosity and grows through continuous practice.
 
 <br/>
 
-**Currently interested in**
+<b>Currently exploring</b>
 
-- Software Engineering
 - Full-stack Development
 - Software Architecture
-- UI / UX Design
-- Photography
+- Database Engineering
+- UI / UX Development
+- Game Development
 
 </td>
 <td width="35%" valign="top">
 
-<img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=600&h=850&q=85" width="100%" alt="Japanese scenery"/>
+<h3>Information.</h3>
+
+<sub>NAME</sub>
+
+Sungnam
+
+<sub>LOCATION</sub>
+
+South Korea
+
+<sub>FIELD</sub>
+
+Software Engineering
+
+<sub>INTERESTS</sub>
+
+Development & Photography
+
+<sub>STATUS</sub>
+
+Always Learning
 
 </td>
 </tr>
 </table>
 
-> 一期一会。
+> 「昨日の自分を超えていけ。」
 >
-> *Every encounter is a once-in-a-lifetime experience.*
+> Become better than you were yesterday.
+
+<br/>
+
+<!-- ━━━━━━━━━━━━━━━ TECHNOLOGY ━━━━━━━━━━━━━━━ -->
 
 ---
 
-## 二、技術 — Technologies
+<sub>02 — TECHNOLOGY / 技術</sub>
 
-<div align="center">
+## My toolkit.
 
-<sub>PROGRAMMING LANGUAGES</sub>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=java,cpp,c,cs,python,swift,js&theme=light" alt="Programming languages"/>
-
-<br/><br/>
-
-<sub>WEB DEVELOPMENT</sub>
+A collection of technologies I use to turn ideas into reality.
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,vite&theme=light" alt="Web development"/>
+<table>
+<tr>
+<td width="180" valign="middle">
 
-<br/><br/>
+<b>01. Languages</b>
 
-<sub>DATABASE & INFRASTRUCTURE</sub>
+<sub>プログラミング</sub>
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=java,c,cpp,cs,python,swift,js&theme=light" alt="Java, C, C++, C#, Python, Swift, JavaScript"/>
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+<b>02. Frontend</b>
+
+<sub>フロントエンド</sub>
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=light" alt="HTML, CSS, React, Vite"/>
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+<b>03. Backend</b>
+
+<sub>バックエンド</sub>
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=light" alt="Node.js, Express"/>
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+<b>04. Database</b>
+
+<sub>データベース</sub>
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" alt="MySQL, PostgreSQL"/>
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+<b>05. Infrastructure</b>
+
+<sub>インフラ</sub>
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=docker,nginx,linux&theme=light" alt="Docker, Nginx, Linux"/>
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+<b>06. Tools</b>
+
+<sub>開発環境</sub>
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,unity&theme=light" alt="Git, GitHub, IntelliJ IDEA, VS Code, Unity"/>
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+<b>07. Creative</b>
+
+<sub>クリエイティブ</sub>
+
+</td>
+<td>
+
+<img src="https://skillicons.dev/icons?i=ps,ae&theme=light" alt="Photoshop, After Effects"/>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,docker,nginx,linux&theme=light" alt="Database and infrastructure"/>
-
-<br/><br/>
-
-<sub>DEVELOPMENT & CREATIVE TOOLS</sub>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,unity,ps,ae&theme=light" alt="Development tools"/>
-
-</div>
+<!-- ━━━━━━━━━━━━━━━ PROJECTS ━━━━━━━━━━━━━━━ -->
 
 ---
 
-## 三、作品 — Selected Projects
+<sub>03 — SELECTED WORKS / 作品集</sub>
 
-<sub>Ideas into reality. 一歩ずつ、前へ。</sub>
+## Things I've built.
+
+<sub>FROM SMALL IDEAS TO MEANINGFUL EXPERIENCES.</sub>
 
 <br/>
 
@@ -121,15 +239,27 @@ I am constantly learning, exploring new technologies, and turning ideas into mea
 <tr>
 <td width="50%" valign="top">
 
-<sub>01 — WEB DEVELOPMENT</sub>
+<sub>PROJECT NO. 001</sub>
 
-<h3>CodeStack</h3>
+<h2>CodeStack.</h2>
 
-<b>Online Learning Platform</b>
+<img src="https://img.shields.io/badge/WEB_APPLICATION-354B44?style=flat-square"/>
 
-<p>
+<h4>Online Learning Platform</h4>
+
 A modern learning platform designed to provide an intuitive and efficient online education experience.
-</p>
+
+<br/>
+
+<b>Features</b>
+
+- Video lecture management
+- Learning progress tracking
+- Learning analytics
+- Administrator dashboard
+- Responsive web interface
+
+<br/>
 
 <code>React</code>
 <code>Node.js</code>
@@ -138,26 +268,30 @@ A modern learning platform designed to provide an intuitive and efficient online
 
 <br/><br/>
 
-<ul>
-<li>Video lecture management</li>
-<li>Learning progress tracking</li>
-<li>Learning analytics</li>
-<li>Administrator dashboard</li>
-</ul>
-
 </td>
-
 <td width="50%" valign="top">
 
-<sub>02 — SOFTWARE ENGINEERING</sub>
+<sub>PROJECT NO. 002</sub>
 
-<h3>Crowdfunding Platform</h3>
+<h2>Crowdfunding.</h2>
 
-<b>Funding Management System</b>
+<img src="https://img.shields.io/badge/SOFTWARE_SYSTEM-788C80?style=flat-square"/>
 
-<p>
-A platform connecting project creators and supporters through a structured funding system.
-</p>
+<h4>Crowdfunding Platform</h4>
+
+A funding management system connecting creative project makers with supporters.
+
+<br/>
+
+<b>Features</b>
+
+- Project management
+- Reward management
+- Socket communication
+- User authentication
+- Database integration
+
+<br/>
 
 <code>Java</code>
 <code>MySQL</code>
@@ -165,47 +299,68 @@ A platform connecting project creators and supporters through a structured fundi
 
 <br/><br/>
 
-<ul>
-<li>Project management</li>
-<li>Reward management</li>
-<li>Socket communication</li>
-<li>Database integration</li>
-</ul>
-
 </td>
 </tr>
 
 <tr>
 <td width="50%" valign="top">
 
-<sub>03 — CREATIVE DEVELOPMENT</sub>
+<sub>PROJECT NO. 003</sub>
 
-<h3>BlueMoonGames</h3>
+<h2>BlueMoonGames.</h2>
 
-<b>Independent Game Development</b>
+<img src="https://img.shields.io/badge/GAME_DEVELOPMENT-596B62?style=flat-square"/>
 
-<p>
+<h4>Independent Game Development</h4>
+
 A creative development initiative exploring interactive storytelling and digital experiences.
-</p>
+
+<br/>
+
+<b>Development Areas</b>
+
+- Game system development
+- Scene management
+- User interface design
+- Interactive storytelling
+
+<br/>
 
 <code>Unity</code>
 <code>C#</code>
 
-</td>
+<br/><br/>
 
+</td>
 <td width="50%" valign="top">
 
-<sub>04 — NEXT CHAPTER</sub>
+<sub>PROJECT NO. 004</sub>
 
-<h3>Coming Soon.</h3>
+<h2>Next Chapter.</h2>
 
-<b>Something new is on the way.</b>
+<img src="https://img.shields.io/badge/COMING_SOON-A3ADA5?style=flat-square"/>
 
-<p>
-Exploring new ideas, learning new technologies, and preparing for the next challenge.
-</p>
+<h4>Research & Development</h4>
 
-まだ、物語は終わらない。
+Exploring new possibilities and preparing for the next creative challenge.
+
+<br/>
+
+<br/>
+
+<div align="center">
+
+<h3>まだ、途中。</h3>
+
+<i>Still in the making.</i>
+
+<br/><br/>
+
+<sub>TO BE CONTINUED...</sub>
+
+</div>
+
+<br/>
 
 </td>
 </tr>
@@ -213,114 +368,160 @@ Exploring new ideas, learning new technologies, and preparing for the next chall
 
 <div align="right">
 
-[View all repositories ↗](https://github.com/VIichan16?tab=repositories)
+[View all projects ↗](https://github.com/VIichan16?tab=repositories)
 
 </div>
 
+<br/>
+
+<!-- ━━━━━━━━━━━━━━━ ACTIVITY ━━━━━━━━━━━━━━━ -->
+
 ---
 
-## 四、日々の記録 — Development Journey
+<sub>04 — DEVELOPMENT RECORD / 開発記録</sub>
+
+## A work in progress.
+
+Every commit represents a small step forward.
+
+<br/>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VIichan16&bg_color=fff7f8&color=9d6575&line=d98c9f&point=8c5264&area=true&area_color=f5c6d0&hide_border=true&custom_title=Development%20Journey" alt="Development activity"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VIichan16&bg_color=F1F0EB&color=354B44&line=547568&point=354B44&area=true&area_color=D6DFD8&hide_border=true&custom_title=Development%20Timeline" width="100%" alt="GitHub Activity Graph"/>
 
-<br/>
+<br/><br/>
 
-<sub>Every commit is a little piece of progress.</sub>
+<img src="https://streak-stats.demolab.com?user=VIichan16&hide_border=true&background=F1F0EB&ring=547568&fire=547568&currStreakLabel=354B44&sideLabels=354B44&currStreakNum=354B44&sideNums=354B44&dates=788C80&stroke=D6DFD8" width="75%" alt="GitHub Streak"/>
 
-<br/>
+<br/><br/>
+
+<sub>SMALL STEPS. CONTINUOUS PROGRESS.</sub>
 
 </div>
 
+<br/>
+
+<!-- ━━━━━━━━━━━━━━━ PHILOSOPHY ━━━━━━━━━━━━━━━ -->
+
 ---
 
-## 五、日常 — Beyond the Code
+<sub>05 — PHILOSOPHY / 信念</sub>
+
+## The way I work.
+
+<br/>
 
 <table>
 <tr>
-<td width="50%">
+<td width="33%" align="center">
 
-<img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=800&h=450&q=85" width="100%" alt="Tokyo scenery"/>
+<sub>01</sub>
 
-</td>
-<td width="50%">
+<h2>学</h2>
 
-<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&h=450&q=85" width="100%" alt="Peaceful landscape"/>
+<b>Learn.</b>
 
-</td>
-</tr>
-<tr>
-<td align="center">
+<sub>Stay curious.</sub>
 
-<sub>街の風景 — City & Culture</sub>
+<br/><br/>
 
 </td>
-<td align="center">
+<td width="33%" align="center">
 
-<sub>日々の瞬間 — Everyday Moments</sub>
+<sub>02</sub>
+
+<h2>創</h2>
+
+<b>Create.</b>
+
+<sub>Make ideas real.</sub>
+
+<br/><br/>
+
+</td>
+<td width="33%" align="center">
+
+<sub>03</sub>
+
+<h2>進</h2>
+
+<b>Improve.</b>
+
+<sub>Keep moving forward.</sub>
+
+<br/><br/>
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-Technology, photography, and the little things in life.
-
-</div>
-
----
-
-## 六、信念 — Philosophy
+<br/>
 
 <div align="center">
 
-<br/>
-
-# 継続は力なり。
-
-**Consistency is strength.**
-
-<br/>
-
-| 学ぶ | 創る | 成長する |
-| :---: | :---: | :---: |
-| Learn | Create | Grow |
-| Stay curious | Build meaningful things | Never stop improving |
-
-<br/>
+### 完璧より、進歩。
 
 *Progress over perfection.*
 
-*Discipline over motivation.*
+<br/>
 
-*Enjoy the journey.*
+Good software is built through curiosity,  
+thoughtful decisions, and continuous improvement.
 
 <br/>
 
 </div>
 
+<!-- ━━━━━━━━━━━━━━━ CONTACT ━━━━━━━━━━━━━━━ -->
+
+---
+
+<sub>06 — CONTACT / 連絡先</sub>
+
+## Let's connect.
+
+<table>
+<tr>
+<td width="150"><b>GitHub</b></td>
+<td><a href="https://github.com/VIichan16">github.com/VIichan16</a></td>
+</tr>
+<tr>
+<td><b>Instagram</b></td>
+<td><a href="https://www.instagram.com/sungnam_pic/">@sungnam_pic</a></td>
+</tr>
+<tr>
+<td><b>Location</b></td>
+<td>South Korea</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ━━━━━━━━━━━━━━━ FOOTER ━━━━━━━━━━━━━━━ -->
+
 ---
 
 <div align="center">
 
-<img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1600&h=350&q=85" width="100%" alt="Japanese landscape"/>
+<br/>
+
+<sub>THANK YOU FOR VISITING.</sub>
+
+<h2>また、いつか。</h2>
+
+*Until next time.*
 
 <br/>
 
-### また、どこかで。
+<sub>DESIGN · ENGINEERING · CREATIVITY</sub>
 
-*Until we meet again.*
+<br/><br/>
 
-<br/>
+<sub>© 2026 SUNGNAM — PERSONAL PORTFOLIO</sub>
 
-[GitHub](https://github.com/VIichan16)
-&nbsp; · &nbsp;
-[Instagram](https://www.instagram.com/sungnam_pic/)
+<br/><br/>
 
-<br/>
-
-<sub>© 2026 Sungnam. Made with curiosity and passion.</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:D6DFD8,100:354B44&height=8&section=footer" width="100%" alt="Footer"/>
 
 </div>
