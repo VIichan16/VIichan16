@@ -3,37 +3,53 @@
 
 <div align="center">
 
-<sub>PERSONAL PORTFOLIO — 2026</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:F1F0EB,50:D6DFD8,100:788C80&height=280&section=header&text=SUNGNAM.&fontSize=75&fontColor=354B44&fontAlignY=45&desc=SOFTWARE%20ENGINEERING%20%26%20DEVELOPMENT&descSize=13&descAlignY=65&animation=fadeIn" alt="SUNGNAM — Software Engineering"/>
 
-<br/>
-
-<h1>S U N G N A M .</h1>
-
-<sub>SOFTWARE ENGINEERING & CREATIVE DEVELOPMENT</sub>
+<sub>PERSONAL PORTFOLIO &nbsp; / &nbsp; EST. 2026</sub>
 
 <br/><br/>
 
-<h3>日々、成長。</h3>
+<h2>日々、成長。</h2>
 
 <i>A little better every day.</i>
 
 <br/><br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=547568&center=true&vCenter=true&width=500&lines=Design.+Develop.+Improve.;Software+Engineering+Student.;Turning+Ideas+Into+Reality.;Always+Learning.+Always+Creating." alt="Design. Develop. Improve."/>
+
+<br/>
+
+<sub>COMPUTER SOFTWARE ENGINEERING</sub>
+
+<br/>
+
+<sub>BASED IN SOUTH KOREA</sub>
+
+<br/><br/>
+
 <a href="https://github.com/VIichan16">
-<img src="https://img.shields.io/badge/GitHub-354B44?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-354B44?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 &nbsp;
 <a href="https://www.instagram.com/sungnam_pic/">
-<img src="https://img.shields.io/badge/Instagram-788C80?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<img src="https://img.shields.io/badge/INSTAGRAM-788C80?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 &nbsp;
 <a href="https://github.com/VIichan16?tab=repositories">
-<img src="https://img.shields.io/badge/Projects-596B62?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
+<img src="https://img.shields.io/badge/PROJECTS-596B62?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
 </a>
 
 <br/><br/>
 
-<sub>BASED IN SOUTH KOREA · COMPUTER SOFTWARE ENGINEERING</sub>
+<img src="https://img.shields.io/badge/STATUS-Always%20Learning-D6DFD8?style=flat-square&labelColor=354B44" alt="Status"/>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=VIichan16&label=VISITORS&color=788C80&style=flat-square" alt="Visitors"/>
+
+<br/><br/>
+
+**学ぶ。　創る。　成長する。**
+
+<sub>LEARN &nbsp; ─ &nbsp; CREATE &nbsp; ─ &nbsp; GROW</sub>
 
 <br/><br/>
 
