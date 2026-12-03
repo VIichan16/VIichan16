@@ -1,0 +1,56 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="405" viewBox="0 0 1200 405">
+
+  <defs>
+    <pattern id="lines" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <line x1="0" y1="0" x2="0" y2="20" stroke="#547568" stroke-width="1" opacity="0.35"/>
+    </pattern>
+
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F0EB"/>
+      <stop offset="100%" stop-color="#D6DFD8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="405" rx="12" fill="url(#background)"/>
+
+  <rect x="855" y="0" width="345" height="405" fill="#D6DFD8"/>
+  <rect x="855" y="0" width="345" height="405" fill="url(#lines)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="52" y="48" font-size="15" letter-spacing="5" fill="#547568">
+      PERSONAL PORTFOLIO — 2026
+    </text>
+
+    <line x1="52" y1="72" x2="802" y2="72" stroke="#A3ADA5"/>
+
+    <text x="45" y="180" font-size="97" font-weight="bold" letter-spacing="4" fill="#354B44">
+      SUNGNAM.
+    </text>
+
+    <text x="52" y="222" font-size="18" letter-spacing="3" fill="#354B44">
+      SOFTWARE ENGINEERING &amp; DEVELOPMENT
+    </text>
+
+    <text x="52" y="285" font-size="31" fill="#354B44">
+      日々、成長。
+    </text>
+
+    <text x="52" y="315" font-size="16" fill="#547568">
+      A little better every day.
+    </text>
+
+    <line x1="52" y1="348" x2="802" y2="348" stroke="#A3ADA5"/>
+
+    <text x="52" y="378" font-size="15" letter-spacing="3" fill="#354B44">
+      BASED IN SOUTH KOREA
+    </text>
+
+    <text x="802" y="378" font-size="15" text-anchor="end" fill="#354B44">
+      VOL. 01
+    </text>
+
+  </g>
+
+</svg>
