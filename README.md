@@ -3,27 +3,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:F1F0EB,50:D6DFD8,100:788C80&height=280&section=header&text=SUNGNAM.&fontSize=75&fontColor=354B44&fontAlignY=45&desc=SOFTWARE%20ENGINEERING%20%26%20DEVELOPMENT&descSize=13&descAlignY=65&animation=fadeIn" alt="SUNGNAM — Software Engineering"/>
-
-<sub>PERSONAL PORTFOLIO &nbsp; / &nbsp; EST. 2026</sub>
+<img src="https://raw.githubusercontent.com/VIichan16/VIichan16/main/banner.svg" width="100%" alt="Sungnam Portfolio"/>
 
 <br/><br/>
 
-<h2>日々、成長。</h2>
+<h3>Design. Develop. Improve.</h3>
 
-<i>A little better every day.</i>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=547568&center=true&vCenter=true&width=500&lines=Design.+Develop.+Improve.;Software+Engineering+Student.;Turning+Ideas+Into+Reality.;Always+Learning.+Always+Creating." alt="Design. Develop. Improve."/>
-
-<br/>
-
-<sub>COMPUTER SOFTWARE ENGINEERING</sub>
-
-<br/>
-
-<sub>BASED IN SOUTH KOREA</sub>
+<sub>COMPUTER SOFTWARE ENGINEERING · SOUTH KOREA</sub>
 
 <br/><br/>
 
@@ -41,21 +27,18 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/STATUS-Always%20Learning-D6DFD8?style=flat-square&labelColor=354B44" alt="Status"/>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=VIichan16&label=VISITORS&color=788C80&style=flat-square" alt="Visitors"/>
+<b>学ぶ。　創る。　成長する。</b>
 
-<br/><br/>
+<br/>
 
-**学ぶ。　創る。　成長する。**
-
-<sub>LEARN &nbsp; ─ &nbsp; CREATE &nbsp; ─ &nbsp; GROW</sub>
+<sub>LEARN ─ CREATE ─ GROW</sub>
 
 <br/><br/>
 
 </div>
 
 ---
+
 
 <!-- ━━━━━━━━━━━━━━━ PROFILE ━━━━━━━━━━━━━━━ -->
 
